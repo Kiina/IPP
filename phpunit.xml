@@ -2,6 +2,7 @@
 <phpunit
     bootstrap="vendor/autoload.php"
     colors="true"
+    convertDeprecationsToExceptions="true"
 >
     <testsuites>
         <testsuite name="unit">
