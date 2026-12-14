@@ -21,7 +21,7 @@ class MemberAttribute implements \JsonSerializable
 
         // determine type if not specified
         if($type===NULL){
-            if(is_integer($value)){
+            if(is_int($value)){
                 $type = \obray\ipp\enums\Types::INTEGER;
             } else if (is_bool($value)){
                 $type = \obray\ipp\enums\Types::BOOLEAN;

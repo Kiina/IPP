@@ -79,7 +79,6 @@ final class WireCompatibilityTest extends TestCase
 
         $this->assertNull($payload->jobAttributes);
         $document = new \ReflectionProperty(IPPPayload::class, 'document');
-        $document->setAccessible(true);
         $this->assertNull($document->getValue($payload));
     }
 

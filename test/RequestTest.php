@@ -9,7 +9,6 @@ final class RequestTest extends \PHPUnit\Framework\TestCase
     public function testBuildPostUrlTranslatesIppSchemes(string $printerUri, string $expected): void
     {
         $method = new \ReflectionMethod(\obray\ipp\Request::class, 'buildPostUrl');
-        $method->setAccessible(true);
 
         $this->assertSame($expected, $method->invoke(null, $printerUri));
     }

@@ -31,7 +31,7 @@ class BooleanTest extends TestCase
         // decode binary
         $decodedValue = $si->decode($binary)->getValue();
         // test if decoded value is same as original
-        $this->assertSame($value, (boolean)$decodedValue);
+        $this->assertSame($value, (bool)$decodedValue);
     }
 
     public function testEncodeAndDecodeBooleanFalse()
@@ -51,7 +51,7 @@ class BooleanTest extends TestCase
         // decode binary
         $decodedValue = $si->decode($binary)->getValue();
         // test if decoded value is same as original
-        $this->assertSame($value, (boolean)$decodedValue);
+        $this->assertSame($value, (bool)$decodedValue);
     }
 
     public function testToString()
